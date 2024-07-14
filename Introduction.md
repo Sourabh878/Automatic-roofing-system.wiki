@@ -54,5 +54,8 @@ Activating the buzzer to sound an alarm when rain is detected..
 
 ![WhatsApp Image 2024-07-14 at 21 00 06_a144fdc2](https://github.com/user-attachments/assets/708ab53f-ad69-4a2e-838b-7c3e4c1c0bd2)
 
+# Conclusion:
+  The automatic roofing system presented in this project represents a significant advancement in providing rain protection for residential buildings, particularly for physically challenged and aged individuals. By leveraging the capabilities of the ATMEGA32 microcontroller and a range of components including servo motor, rain sensor and buzzer, the system achieves seamless automation and effective rain detection.
+
 
 
