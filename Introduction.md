@@ -1,10 +1,7 @@
-# Automatic Roofing System
+
+<img width="679" alt="image" src="https://github.com/user-attachments/assets/0719e7dc-7bfd-47a8-aaf4-cba2265b71c1">
+
 # Mentor: Niranjan Muchandi
-
-
-
-
-
 ## Contributors:
 | S_no |Name|
 |------|----|
